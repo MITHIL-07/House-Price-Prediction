@@ -60,8 +60,7 @@ Python, pandas, NumPy, scikit-learn, matplotlib, seaborn, joblib
 ```
 .
 ├── House_Price_Prediction_Dataset.csv
-├── house_price_prediction.ipynb      # notebook (or house_price_single_csv.py)
-├── house_price_model.joblib          # saved pipeline (optional to commit)
+├── house_price_prediction.ipynb      
 └── README.md
 ```
 
